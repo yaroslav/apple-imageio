@@ -10,6 +10,7 @@ publish = false
 rust-version = "1.88"
 license = "MIT"
 readme = "README.md"
+repository = "https://github.com/yaroslav/apple-imageio"
 documentation = "https://docs.rs/apple-imageio"
 keywords = ["image", "heic", "imageio", "macos", "decode"]
 categories = ["multimedia::images", "os::macos-apis"]
