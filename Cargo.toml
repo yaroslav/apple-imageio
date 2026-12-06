@@ -6,7 +6,6 @@ description = """\
     its frameworks loaded at the first call instead of linked\
     """
 edition = "2024"
-publish = false
 rust-version = "1.88"
 license = "MIT"
 readme = "README.md"

@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 (not released yet)
+## 0.1.0 - 2026-12-06
 
 - `is_available()` says whether ImageIO is there. Its frameworks (ImageIO,
   CoreGraphics, CoreFoundation and the Objective-C runtime) are loaded by the
