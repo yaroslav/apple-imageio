@@ -1,0 +1,27 @@
+[package]
+name = "apple-imageio"
+version = "0.1.0"
+description = """\
+    HEIC and every other picture macOS reads, decoded by Apple's ImageIO, \
+    its frameworks loaded at the first call instead of linked\
+    """
+edition = "2024"
+publish = false
+rust-version = "1.88"
+license = "MIT"
+readme = "README.md"
+documentation = "https://docs.rs/apple-imageio"
+keywords = ["image", "heic", "imageio", "macos", "decode"]
+categories = ["multimedia::images", "os::macos-apis"]
+include = ["/src", "/tests", "/README.md", "/CHANGELOG.md", "/LICENSE"]
+
+[package.metadata.docs.rs]
+default-target = "aarch64-apple-darwin"
+targets = ["aarch64-apple-darwin", "x86_64-apple-darwin"]
+
+[target.'cfg(target_os = "macos")'.dependencies]
+libloading = "0.9.0"
+
+[dev-dependencies]
+png = "0.18.1"
+proptest = "1.12.0"
